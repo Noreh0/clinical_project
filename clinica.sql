@@ -1,0 +1,28 @@
+-- create database clinica;
+-- use clinica;
+-- 
+-- create table usuario(
+-- 	id_usuario int auto_increment not null primary key,
+--     nome_usuario varchar(100) not null,
+--     email_usuario varchar(100) not null unique,
+--     senha varchar(255) not null
+--     );
+-- 
+-- create table atendimento(
+-- 	id_atendimento int auto_increment not null primary key,
+--     especialidade_atendimento varchar(100) not null unique
+--     );
+-- 
+-- create table paciente(
+-- 	id_paciente int auto_increment primary key not null ,
+--     nome_paciente varchar(100) not null ,
+--     email_paciente varchar(100) not null ,
+--     celular_paciente varchar(20) ,
+--     atendimento_id int not null,
+--     foreign key (atendimento_id) references atendimento(id_atendimento),
+--     observacao_paciente text,
+--     data_consulta date,
+--     hora_consulta time,
+--     status_paciente varchar(15) default 'Pendente',
+--     criado_em timestamp default current_timestamp
+--     )
