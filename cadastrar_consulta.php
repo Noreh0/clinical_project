@@ -14,10 +14,11 @@ if ($id_atendimento === '') {
 $sql = "INSERT INTO paciente(nome_paciente, email_paciente, celular_paciente, atendimento_id, observacao_paciente)
         VALUES('$nome', '$email', '$celular', '$id_atendimento', '$observacao')";
 
-mysqli_query($conexao, $sql);
+if (mysqli_query($conexao, $sql)) {
+    header("Location: sucesso.php");
+    exit;
+}
 
-echo"Pré-Agendamento realizado com sucesso!";
-echo"<br><br>";
-echo"<a href='index.php'>Voltar</a>";
+die("Não foi possível salvar a consulta.");
 
 ?>
